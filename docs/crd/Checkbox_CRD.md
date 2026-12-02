@@ -1,7 +1,7 @@
 ---
 id: checkbox
 name: Checkbox
-version: 0.1.1
+version: 0.2.0
 format: 2
 lifecycle: active
 tier: core
@@ -9,7 +9,7 @@ composition: basic
 category: forms
 status:
   requirements: in_progress
-  design_specs: in_progress
+  design_specs: complete
   implementation: not_started
   docs_guidance: in_progress
 figma: https://www.figma.com/design/ZKI2mH6N93FXT1FKspn1Bg/?node-id=75-167
@@ -137,6 +137,11 @@ None: Checkbox owns no copy. The Label is the consumer's.
 
 | Property | Type | Default | Options | Description |
 |---|---|---|---|---|
+| value | Variant | unchecked | unchecked, checked, mixed | Mixed is set by the consumer only (F2) |
+| state | Variant | default | default, hover, pressed, focus, disabled | Hover, pressed and focus are interaction states: show them in Figma, don't build them as a prop |
+| error | Variant | false | false, true | Never with disabled (S2) |
+| Label | Text | Checkbox label | | |
+| Show label | Boolean | true | | Off needs an accessible name (A4) |
 
 ## Design decisions
 
