@@ -1,9 +1,9 @@
 ---
 id: checkbox
 name: Checkbox
-version: 0.1.0
+version: 0.1.1
 format: 2
-lifecycle: requested
+lifecycle: active
 tier: core
 composition: basic
 category: forms
@@ -114,6 +114,12 @@ None: Checkbox owns no copy. The Label is the consumer's.
 * An error message rendered by Checkbox: it would duplicate the job for groups.
 * Truncating the Label: a cut-off consent label hides what's being agreed to.
 * Checkbox managing its children for select-all: that would make it composite.
+* The accent colour for a checked Box: the products this serves show selection in green.
+* A new Semantic bold success background for the Box: other components would misuse it for
+  selection.
+* The concept's off-scale Box size and corner radius: the nearest scale steps read the same.
+* A smaller Label text style: smaller than the form text around it, and long consent labels
+  get harder to read.
 
 ## Open questions
 
@@ -144,6 +150,10 @@ None: Checkbox owns no copy. The Label is the consumer's.
   checkboxes would ship.
 * 2026-12-02: B5, mixed changes don't animate: the change comes from other checkboxes, and
   motion there distracts.
+* 2026-12-02: A checked Box is green, from the green ramp in the Component tier: the products
+  this serves show selection in green. Shared with future Radio and Switch.
+* 2026-12-02: Hover and pressed on an unchecked Box are green too, so hover previews the checked
+  colour.
 
 ---
 
